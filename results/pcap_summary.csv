@@ -1,0 +1,7 @@
+pcap_file,protocol,scenario,packet_count,pcap_file_size_bytes,pcap_duration_seconds,payload_sum_bytes_tcpdump
+rudp_A.pcap,R-UDP,A,2052,1566408,11.813884,1447368
+rudp_B.pcap,R-UDP,B,2052,1566408,107.033938,1447368
+rudp_C.pcap,R-UDP,C,2052,1566408,211.453766,1447368
+tcp_A.pcap,TCP,A,127,1059173,0.133141,1048719
+tcp_B.pcap,TCP,B,763,1112285,6.489445,1048719
+tcp_C.pcap,TCP,C,881,1122304,20.525228,1048356

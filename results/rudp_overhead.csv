@@ -1,0 +1,16 @@
+metric,value
+filesize_bytes,1048576
+chunk_size_bytes,1024
+total_data_packets,1024
+payload_bytes,1048576
+mean_data_header_overhead_bytes,232.92
+total_data_header_overhead_bytes,238506
+start_packet_overhead_bytes,181
+end_packet_overhead_bytes,135
+ack_start_overhead_bytes,156
+ack_data_overhead_bytes_each,154
+ack_data_overhead_bytes_total,157696
+ack_end_overhead_bytes,156
+control_overhead_total_bytes,158324
+total_rudp_overhead_bytes,396830
+overhead_percent_over_payload,37.84

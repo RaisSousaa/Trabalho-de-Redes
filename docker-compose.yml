@@ -1,0 +1,49 @@
+services:
+  tcp-server:
+    build: .
+    container_name: redes2_tcp_server
+    working_dir: /app
+    command: python3 server/tcp_server.py
+    volumes:
+      - .:/app
+    ports:
+      - "5001:5001"
+    networks:
+      - redes2_net
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+
+  rudp-server:
+    build: .
+    container_name: redes2_rudp_server
+    working_dir: /app
+    command: python3 server/rudp_server.py
+    volumes:
+      - .:/app
+    ports:
+      - "5003:5003/udp"
+    networks:
+      - redes2_net
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+
+  client:
+    build: .
+    container_name: redes2_client
+    working_dir: /app
+    command: /bin/bash
+    volumes:
+      - .:/app
+    networks:
+      - redes2_net
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    stdin_open: true
+    tty: true
+
+networks:
+  redes2_net:
+    driver: bridge
